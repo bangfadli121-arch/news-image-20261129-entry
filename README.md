@@ -1,8 +1,8 @@
 # 29 November 2026 in One Image
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261129)
-[![Competition](https://img.shields.io/badge/competition-news--image--20261129-red)](https://make.fun/bounty/news-image-20261129)
-[![Reward](https://img.shields.io/badge/reward-%24100-green)](https://make.fun/bounty/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/bangfadli121-arch/news-image-20261129-entry/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/bangfadli121-arch/news-image-20261129-entry/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A newspaper front page summing up the world's news of Sunday 29 November
 2026 in a single 1024x1024 image, for the make.fun competition
